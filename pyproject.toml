@@ -1,0 +1,17 @@
+[project]
+name = "verificador-de-digito"
+version = "0.1.0"
+description = "Script em Python que calcula o primeiro dígito verificador de um CPF a partir dos seus nove primeiros números, usando o algoritmo oficial de validação (módulo 11)."
+readme = "README.md"
+authors = [
+    { name = "Diigz", email = "rodrigoclima188@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = []
+
+[project.scripts]
+verificador-de-digito = "verificador_de_digito:main"
+
+[build-system]
+requires = ["uv_build>=0.12.1,<0.13.0"]
+build-backend = "uv_build"
